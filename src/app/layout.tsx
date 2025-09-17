@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -32,7 +33,7 @@ export default function RootLayout({
               <span className="text-sm font-semibold tracking-wide">LLM Query App</span>
             </div>
             <nav className="text-xs text-foreground/70">
-              <a className="hover:text-foreground transition" href="/">Home</a>
+              <Link className="hover:text-foreground transition" href="/">Home</Link>
             </nav>
           </div>
         </header>
